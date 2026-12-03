@@ -137,7 +137,7 @@ await variants(row, 'AboutSection', BP, async ({ breakpoint }) => {
   const lay = box(c, { name: 'layout', dir: mob ? 'VERTICAL' : 'HORIZONTAL', gap: mob ? 'space/40' : 'space/72', fillW: true })
   const t = box(lay, { name: 'text', gap: 'space/16', grow: !mob, fillW: mob })
   if (!mob) t.layoutGrow = 1
-  await text(t, 'I’m a product designer based in Ukraine. Over the last 6 years I’ve focused on B2B SaaS, enterprise tools, and design systems — products where complexity needs to be tamed, not hidden.', 'Body/LG', 'color/fg/muted', { fillW: true, name: 'p1' })
+  await text(t, 'I’m a product designer based in Europe. Over the last 6 years I’ve focused on B2B SaaS, enterprise tools, and design systems — products where complexity needs to be tamed, not hidden.', 'Body/LG', 'color/fg/muted', { fillW: true, name: 'p1' })
   await text(t, 'I work from discovery and structure all the way through to a Figma file ready for development. I ask questions instead of making assumptions, and flag problems early rather than late.', 'Body/LG', 'color/fg/muted', { fillW: true, name: 'p2' })
   const cvw = box(t, { name: 'cv', fillW: mob }); bind(cvw, 'paddingTop', 'space/8')
   const cv = await inst(cvw, 'Button', { variant: 'ghost', state: 'default' }, { label: 'View CV ↗' })

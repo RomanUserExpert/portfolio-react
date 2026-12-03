@@ -236,7 +236,7 @@ const footer = await variants(row, 'Footer', [{ breakpoint: 'desktop' }, { break
   c.strokes = [paint('color/border/default')]; c.strokeTopWeight = 1; c.strokeBottomWeight = 0; c.strokeLeftWeight = 0; c.strokeRightWeight = 0
   const inner = box(c, { name: 'inner', dir: mob ? 'VERTICAL' : 'HORIZONTAL', justify: mob ? 'MIN' : 'SPACE_BETWEEN', align: 'CENTER', gap: mob ? 'space/4' : undefined, fillW: true })
   await rawText(inner, '© 2026 Roman Ovcharenko', { size: 'font/size/xs', lh: 160, color: 'color/fg/muted', name: 'copyright' })
-  await rawText(inner, 'Product Designer · Ukraine', { size: 'font/size/xs', lh: 160, color: 'color/fg/muted', name: 'meta' })
+  await rawText(inner, 'Product Designer · Europe', { size: 'font/size/xs', lh: 160, color: 'color/fg/muted', name: 'meta' })
   return c
 })
 

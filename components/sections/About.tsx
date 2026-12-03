@@ -28,7 +28,7 @@ export default function About() {
       <SectionLabel>About</SectionLabel>
       <div className={styles.layout}>
         <div className={styles.text}>
-          <p>I&apos;m a product designer based in Ukraine. Over the last 6 years I&apos;ve focused on B2B SaaS, enterprise tools, and design systems — products where complexity needs to be tamed, not hidden.</p>
+          <p>I&apos;m a product designer based in Europe. Over the last 6 years I&apos;ve focused on B2B SaaS, enterprise tools, and design systems — products where complexity needs to be tamed, not hidden.</p>
           <p>I work from discovery and structure all the way through to a Figma file ready for development. I ask questions instead of making assumptions, and flag problems early rather than late.</p>
           <Link href="/cv" className={styles.cvLink}>View CV ↗</Link>
         </div>

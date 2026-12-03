@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <span>© 2026 Roman Ovcharenko</span>
-        <span>Product Designer · Ukraine</span>
+        <span>Product Designer · Europe</span>
       </div>
     </footer>
   )
